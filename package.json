@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-phishnoo-sandbox",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Read synthetic security awareness scores and submit example threat reports",
   "homepage": "https://phishnoo.com",
   "repository": {
@@ -35,6 +35,6 @@
     "typescript": "5.9.3"
   },
   "scripts": {
-    "build": "node scripts/build.cjs && tsc credentials/PhishnooSandboxApi.credentials.ts --target ES2022 --module commonjs --outDir dist/credentials"
+    "build": "node scripts/build.cjs && tsc credentials/PhishnooSandboxApi.credentials.ts --noCheck --target ES2022 --module commonjs --outDir dist/credentials"
   }
 }

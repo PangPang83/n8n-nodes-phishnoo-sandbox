@@ -1,12 +1,20 @@
-export class PhishnooSandboxApi {
+import type { IAuthenticateGeneric, ICredentialTestRequest, ICredentialType, INodeProperties } from 'n8n-workflow';
+
+export class PhishnooSandboxApi implements ICredentialType {
   name = 'phishnooSandboxApi';
   displayName = 'Phishnoo Sandbox API';
   documentationUrl = 'https://api.phishnoo.nl/docs';
-  properties = [{displayName: 'Sandbox key', name: 'sandboxKey', type: 'string',
+  properties: INodeProperties[] = [{displayName: 'Sandbox key', name: 'sandboxKey', type: 'string',
     typeOptions: {password: true}, default: '', required: true}];
-  authenticate = {type: 'generic', properties: {
+  authenticate: IAuthenticateGeneric = {type: 'generic', properties: {
     headers: {Authorization: '=Bearer {{$credentials.sandboxKey}}'},
   }};
-  test = {request: {baseURL: 'https://api.phishnoo.nl', url: '/v1/me'}};
+  test: ICredentialTestRequest = {
+    request: {
+      method: 'GET',
+      baseURL: 'https://api.phishnoo.nl',
+      url: '/v1/me',
+    },
+  };
 }
 
