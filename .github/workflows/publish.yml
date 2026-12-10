@@ -18,6 +18,7 @@ jobs:
           registry-url: https://registry.npmjs.org
       - run: npm install --global npm@11.15.0
       - run: node --check nodes/PhishnooSandbox.node.js
-      - run: node --check credentials/PhishnooSandboxApi.credentials.js
+      - run: npm ci --ignore-scripts --legacy-peer-deps
       - run: npm run build
+      - run: node --check dist/credentials/PhishnooSandboxApi.credentials.js
       - run: npm publish --access public --provenance --ignore-scripts

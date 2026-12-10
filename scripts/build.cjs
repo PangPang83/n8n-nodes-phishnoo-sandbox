@@ -5,6 +5,4 @@ const root = join(__dirname, '..');
 const output = join(root, 'dist');
 
 rmSync(output, { recursive: true, force: true });
-for (const directory of ['nodes', 'credentials']) {
-  cpSync(join(root, directory), join(output, directory), { recursive: true });
-}
+cpSync(join(root, 'nodes'), join(output, 'nodes'), { recursive: true });

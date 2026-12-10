@@ -1,4 +1,4 @@
-class PhishnooSandboxApi {
+export class PhishnooSandboxApi {
   name = 'phishnooSandboxApi';
   displayName = 'Phishnoo Sandbox API';
   documentationUrl = 'https://api.phishnoo.nl/docs';
@@ -10,4 +10,3 @@ class PhishnooSandboxApi {
   test = {request: {baseURL: 'https://api.phishnoo.nl', url: '/v1/me'}};
 }
 
-module.exports = {PhishnooSandboxApi};
