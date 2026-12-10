@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-phishnoo-sandbox",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Read synthetic security awareness scores and submit example threat reports",
   "homepage": "https://phishnoo.com",
   "repository": {

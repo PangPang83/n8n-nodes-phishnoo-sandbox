@@ -3,6 +3,7 @@ import type { IAuthenticateGeneric, ICredentialTestRequest, ICredentialType, INo
 export class PhishnooSandboxApi implements ICredentialType {
   name = 'phishnooSandboxApi';
   displayName = 'Phishnoo Sandbox API';
+  icon: ICredentialType['icon'] = 'file:../nodes/phishnoo.svg';
   documentationUrl = 'https://api.phishnoo.nl/docs';
   properties: INodeProperties[] = [{displayName: 'Sandbox key', name: 'sandboxKey', type: 'string',
     typeOptions: {password: true}, default: '', required: true}];
