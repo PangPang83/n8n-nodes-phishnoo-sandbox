@@ -2,6 +2,6 @@
 
 Read synthetic scores or submit an example threat report. Use an operator-issued sandbox key in the Phishnoo Sandbox API credential.
 
-This is an unsigned development package. Install it on a development n8n instance for runtime review. Verified community publication requires the maintainer's npm namespace, provenance, and an n8n submission.
+Install the package on a development n8n instance to try it. This standalone node is licensed under the [MIT License](LICENSE).
 
 [Phishnoo](https://phishnoo.com) · [Developer docs](https://api.phishnoo.nl/docs)

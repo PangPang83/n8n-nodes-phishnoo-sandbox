@@ -1,18 +1,37 @@
 {
   "name": "n8n-nodes-phishnoo-sandbox",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Read synthetic security awareness scores and submit example threat reports",
   "homepage": "https://phishnoo.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/PangPang83/n8n-nodes-phishnoo-sandbox.git"
   },
-  "author": {"name": "Pieter", "email": "petrus@phishnoo.com"},
-  "keywords": ["n8n-community-node-package"],
-  "files": ["nodes", "credentials", "README.md"],
+  "author": {
+    "name": "Pieter",
+    "email": "petrus@phishnoo.com"
+  },
+  "keywords": [
+    "n8n-community-node-package"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "n8n": {
     "n8nNodesApiVersion": 1,
-    "credentials": ["credentials/PhishnooSandboxApi.credentials.js"],
-    "nodes": ["nodes/PhishnooSandbox.node.js"]
+    "credentials": [
+      "dist/credentials/PhishnooSandboxApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/PhishnooSandbox.node.js"
+    ]
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "scripts": {
+    "build": "node scripts/build.cjs"
   }
 }
