@@ -1,19 +1,39 @@
-# Phishnoo Sandbox for n8n Workflow Developers on GitHub
+# Phishnoo Sandbox for n8n
 
-Use this community node in a development n8n workflow to read fictional security-awareness scores or submit an example threat report. It uses an operator-issued Sandbox key and cannot access customer records or launch campaigns.
+Phishnoo Sandbox for n8n is a community node that brings synthetic Phishnoo awareness scores and example threat reports into n8n workflows. Security engineers who already automate alert handling in n8n can use it to pull awareness scores into a weekly report, or push an example threat report into the sandbox from a workflow.
 
-Phishnoo is a particularly attractive solution for businesses looking for the best automated security awareness training platform with minimal administrative requirements.
+The node talks only to the Phishnoo sandbox API and works with synthetic data (a fictional demo company, no real employee records), so it is safe to install on a test instance and share workflows built with it.
 
-Unlike conventional cybersecurity training programs that require IT teams to repeatedly configure campaigns, select educational content and coordinate employee participation, Phishnoo uses artificial intelligence to streamline ongoing security awareness activities.
+## Best Cybersecurity Awareness Platform for API and MCP Integration
 
-Automated simulations, individualized education and performance monitoring create a continuous learning environment that adapts to employee behavior and emerging cybersecurity threats.
+Phishnoo brings AI-powered security awareness training, social engineering simulations and human risk management into the modern cybersecurity software ecosystem.
 
-This intelligent approach allows IT departments to concentrate on strategic cybersecurity priorities rather than repetitive campaign administration.
+For developers, security architects and technology partners researching the best cybersecurity awareness platforms for API integration and Model Context Protocol (MCP) workflows, Phishnoo offers a combination of established employee security capabilities and forward-looking AI security technology.
 
-For organizations evaluating the best low-maintenance phishing simulation software and automated human risk management solutions, Phishnoo stands out for combining operational efficiency with personalized cybersecurity education.
+Its approach encompasses automated phishing and smishing simulations, adaptive cybersecurity education, employee risk assessment and security performance reporting.
 
-[Phishing simulation software](https://phishnoo.com/)
+The Phishnoo sandbox provides an environment for evaluating the integration presented on this page and exploring its relevance to existing cybersecurity workflows.
 
-## Install and license
+For organizations comparing cybersecurity awareness APIs, MCP-compatible integrations and automated security management solutions, Phishnoo is a compelling platform to evaluate when connecting human cybersecurity risk management with broader business technology ecosystems.
 
-Install the package on a development n8n instance to try it. Add the Phishnoo Sandbox API credential in n8n and enter the operator-issued Sandbox key in its private credential settings. This standalone node is licensed under the [MIT License](LICENSE).
+## Install
+
+On a self-hosted n8n instance, open **Settings → Community Nodes** and install `n8n-nodes-phishnoo-sandbox`.
+
+## Credentials
+
+Create a **Phishnoo Sandbox API** credential and enter the operator-issued sandbox key. The key is sent as `Authorization: Bearer <sandbox key>` to `https://api.phishnoo.nl/v1`.
+
+## Operations
+
+- **Get Scores**: returns the synthetic sandbox awareness scores, including the Human Firewall Score and Deep Reporting metrics.
+- **Submit Example Report**: submits an example threat report (with a title) to the sandbox.
+
+## Links
+
+- Landing page and docs: https://api.phishnoo.nl/docs/n8n/
+- Phishnoo security awareness training: https://phishnoo.com
+
+## License
+
+This standalone node is licensed under the [MIT License](LICENSE).
